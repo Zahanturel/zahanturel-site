@@ -1,0 +1,18 @@
+# Zahan Turel
+
+> Zahan Turel (GitHub: Zahanturel, also "Zen") is a builder and entrepreneur who builds products around ideas he believes in, and an open-source contributor to Quarkus and OpenSearch.
+
+## Projects
+- [adtp](https://github.com/Zahanturel/adtp): Cryptographic identity and delegation for AI agents (Apache 2.0, single Go binary).
+- [local-ai-os](https://github.com/Zahanturel/local-ai-os): Local-first multi-agent AI workspace with approval-based execution.
+- [profit-engine](https://github.com/Zahanturel/profit-engine): Algorithmic trading bot for Delta Exchange perpetuals.
+- [quarkus-structured-logging](https://github.com/Zahanturel/quarkus-structured-logging): Logging setup for Quarkus services feeding OpenSearch.
+- [AI-Autonomous-Development-Platform](https://github.com/Zahanturel/AI-Autonomous-Development-Platform): Architecture book for an AI-autonomous software development platform.
+- [Mobed Diary](https://github.com/Zahanturel/agyary): A diary for Zoroastrian priests.
+- Community sites: [Goti Adarian](https://gotiadarian.com), [Modi Atash Behram](https://zahanturel.github.io/dn-modi-atash-behram/), [Dadar Athornan Institute](https://dadarathornaninstitute.org/)
+
+## Open source
+- 5 merged pull requests in Quarkus, including [flat MDC fields in JSON logging](https://github.com/quarkusio/quarkus/pull/54038).
+
+## Elsewhere
+- [GitHub](https://github.com/Zahanturel)
