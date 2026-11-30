@@ -1,21 +1,23 @@
 # Zahan Turel
 
-> Zahan Turel (GitHub: Zahanturel, also "Zen") is a builder and entrepreneur who builds products around ideas he believes in. He is building one platform for everything Parsi Zoroastrian. He is also an open-source contributor to Quarkus and OpenSearch.
+> Zahan Turel (GitHub: Zahanturel, also "Zen") is a builder and entrepreneur who is building one platform for everything Parsi Zoroastrian. He is also an open-source contributor to Quarkus and OpenSearch.
 
-## Current project: the Parsi platform
+## The platform
 - The app: today's date, calendars (Shahenshahi, Kadmi, Gregorian) and prayers.
-- Events and marketplace for the community.
-- Fire temples: find one and request prayers.
+- Events and a marketplace for the community.
+- Fire temples: find one and ask for prayers.
 - Mobed Diary, for priests: a calendar and booking tool. Source: https://github.com/Zahanturel/agyary
 - Goti Adarian: a live records archive for a fire temple in Surat, India (https://gotiadarian.com).
 - Recipient of an Emergent Ventures grant (2026) for records digitization of Zoroastrian fire temples.
+
+## Why
+Every fire temple still keeps the Roj Mah chopro, and parents still write events and prayers on the Parsi calendar on the wall. Zahan is building what comes next: one platform with all of it, for every Parsi Zoroastrian.
 
 ## Other projects
 - [adtp](https://github.com/Zahanturel/adtp): Cryptographic identity and delegation for AI agents (Apache 2.0, single Go binary).
 - [local-ai-os](https://github.com/Zahanturel/local-ai-os): Local-first multi-agent AI workspace with approval-based execution.
 - [profit-engine](https://github.com/Zahanturel/profit-engine): Algorithmic trading bot for Delta Exchange perpetuals.
 - [quarkus-structured-logging](https://github.com/Zahanturel/quarkus-structured-logging): Logging setup for Quarkus services feeding OpenSearch.
-- [AI-Autonomous-Development-Platform](https://github.com/Zahanturel/AI-Autonomous-Development-Platform): Architecture book for an AI-autonomous software development platform.
 - Community sites: [Modi Atash Behram](https://zahanturel.github.io/dn-modi-atash-behram/), [Dadar Athornan Institute](https://dadarathornaninstitute.org/)
 
 ## Open source
