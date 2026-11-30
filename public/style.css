@@ -24,7 +24,7 @@ em.acc{font-family:var(--serif);font-style:italic;font-weight:500;font-variation
 .island nav{display:flex;gap:1.3rem;font-size:.92rem;font-weight:500}
 .island nav a{text-decoration:none;color:var(--ink2);transition:color .25s}
 .island nav a:hover{color:var(--ink)}
-.island .go{background:var(--ink);color:#fff;text-decoration:none;font-size:.88rem;font-weight:600;padding:.55rem 1.1rem;border-radius:999px;transition:background .25s,color .25s}
+.island .go{white-space:nowrap;background:var(--ink);color:#fff;text-decoration:none;font-size:.88rem;font-weight:600;padding:.55rem 1.1rem;border-radius:999px;transition:background .25s,color .25s}
 .island .go:hover{background:var(--coral);color:var(--ink)}
 @media(max-width:700px){.island nav{display:none}.island{left:12px;right:12px;transform:none;justify-content:space-between;gap:1rem;max-width:calc(100vw - 24px)}}
 
