@@ -3,11 +3,13 @@
 **One platform for everything Parsi Zoroastrian.**
 I'm Zahan Turel, and this is what I'm building.
 
-On the Parsi calendar on the wall, our parents write down every event and every prayer. Every fire temple still keeps the Roj Mah chopro. Our trusts are still run the old way.
+To this day, our parents write every event and every prayer on the Parsi calendar that hangs on the wall. Every fire temple still keeps the Roj Mah chopro. Our trusts are still run the old way.
 
 That's how our community has kept going. But the world has moved on, and our community hasn't yet caught up with the era we live in.
 
 I'm building what comes next: one platform with all of it. The app, events, a marketplace, our fire temples and our priests, for every Parsi Zoroastrian.
+
+I want to see our community together, in harmony.
 
 ## Rules agreed
 - No mention of AI as a tool, reels, social plans, or being "the best".

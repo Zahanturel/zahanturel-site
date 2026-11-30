@@ -11,7 +11,7 @@
 - Recipient of an Emergent Ventures grant (2026) for records digitization of Zoroastrian fire temples.
 
 ## Why
-Every fire temple still keeps the Roj Mah chopro, and parents still write events and prayers on the Parsi calendar on the wall. Zahan is building what comes next: one platform with all of it, for every Parsi Zoroastrian.
+To this day, parents write every event and every prayer on the Parsi calendar that hangs on the wall, every fire temple still keeps the Roj Mah chopro, and trusts are still run the old way. Zahan is building what comes next: one platform with all of it, for every Parsi Zoroastrian. He wants to see the community together, in harmony.
 
 ## Products and tools (private, described only)
 - Vault: a personal secrets manager built so the server never sees what is stored.
