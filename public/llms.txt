@@ -1,10 +1,12 @@
 # Zahan Turel
 
-> Zahan Turel (GitHub: Zahanturel, also "Zen") is a builder and entrepreneur who builds products around ideas he believes in. His current project is digitizing community workflows for Zoroastrian fire temples. He is also an open-source contributor to Quarkus and OpenSearch.
+> Zahan Turel (GitHub: Zahanturel, also "Zen") is a builder and entrepreneur who builds products around ideas he believes in. He is building one platform for everything Parsi Zoroastrian. He is also an open-source contributor to Quarkus and OpenSearch.
 
-## Current project: digitizing community workflows
-- Mobed Diary: a calendar and booking tool for Zoroastrian priests (mobeds), with Shahenshahi, Kadmi and Gregorian calendars, automatic memorial schedules, and WhatsApp reminders for families who agreed. Source: https://github.com/Zahanturel/agyary
-- The Parsi app: for Parsi Zoroastrians, showing today's date and prayers, finding a fire temple, and requesting prayers that the priest confirms.
+## Current project: the Parsi platform
+- The app: today's date, calendars (Shahenshahi, Kadmi, Gregorian) and prayers.
+- Events and marketplace for the community.
+- Fire temples: find one and request prayers.
+- Mobed Diary, for priests: a calendar and booking tool. Source: https://github.com/Zahanturel/agyary
 - Goti Adarian: a live records archive for a fire temple in Surat, India (https://gotiadarian.com).
 - Recipient of an Emergent Ventures grant (2026) for records digitization of Zoroastrian fire temples.
 
