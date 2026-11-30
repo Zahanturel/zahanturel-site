@@ -13,6 +13,15 @@
 ## Why
 Every fire temple still keeps the Roj Mah chopro, and parents still write events and prayers on the Parsi calendar on the wall. Zahan is building what comes next: one platform with all of it, for every Parsi Zoroastrian.
 
+## Products and tools (private, described only)
+- Vault: a personal secrets manager built so the server never sees what is stored.
+- Trust accounts: statutory accounts for public charitable trusts, built around the Bombay Public Trusts Act.
+- Parsi Knowledge Graph: a verified, sourced archive of Parsi and Zoroastrian people, institutions, objects and traditions.
+- PDA engine: estimating and vessel boarding forms for Indian ship agents, working locally first.
+
+## Work
+- Backend engineering intern at Multiplus Financial Services, January to June 2026 (Java, Quarkus, MySQL, OpenSearch): a data ingestion pipeline handling more than 17 million records with de-duplication and a full audit trail; a composite fund ranking engine; a production logging and monitoring stack on ELK and OpenSearch; multi-factor authentication with one-time codes (TOTP).
+
 ## Other projects
 - [adtp](https://github.com/Zahanturel/adtp): Cryptographic identity and delegation for AI agents (Apache 2.0, single Go binary).
 - [local-ai-os](https://github.com/Zahanturel/local-ai-os): Local-first multi-agent AI workspace with approval-based execution.
