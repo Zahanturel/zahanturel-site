@@ -21,7 +21,7 @@ Every fire temple still keeps the Roj Mah chopro, and parents still write events
 - Community sites: [Modi Atash Behram](https://zahanturel.github.io/dn-modi-atash-behram/), [Dadar Athornan Institute](https://dadarathornaninstitute.org/)
 
 ## Open source
-- 5 merged pull requests in Quarkus, including [flat MDC fields in JSON logging](https://github.com/quarkusio/quarkus/pull/54038).
+- 1,198 contributions on GitHub in the last year (GitHub-reported: 770 commits, 27 pull requests, 18 issues), including 5 merged pull requests in Quarkus such as [flat MDC fields in JSON logging](https://github.com/quarkusio/quarkus/pull/54038).
 
 ## Elsewhere
 - [GitHub](https://github.com/Zahanturel)

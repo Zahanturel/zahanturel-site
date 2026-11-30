@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://zahanturel.pages.dev/sitemap.xml

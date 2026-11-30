@@ -12,7 +12,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.6 var(--sans
 /* soft grain so the ground is not flat */
 body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;mix-blend-mode:multiply;
   background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .18  0 0 0 0 .12  0 0 0 0 .25  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-main,header,footer{position:relative;z-index:1}
+main,footer{position:relative;z-index:1}
+header{position:relative;z-index:30}
 a{color:inherit}
 .wrap{max-width:74rem;margin:0 auto;padding:0 1.5rem}
 .mono{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
@@ -30,7 +31,7 @@ em.acc{font-family:var(--serif);font-style:italic;font-weight:500;font-variation
 
 /* hero */
 .hero{padding:9rem 0 4rem}
-.hero h1{margin:1.2rem 0 0;font-size:clamp(3.4rem,10.5vw,9.4rem);font-weight:800;letter-spacing:-.055em;line-height:.9;max-width:14ch}
+.hero h1{margin:1.2rem 0 0;font-size:clamp(3.4rem,10.5vw,9.4rem);font-weight:800;letter-spacing:-.04em;line-height:.92;max-width:14ch}
 .hero .by{margin:2rem 0 0;font-size:clamp(1.2rem,2.2vw,1.7rem);color:var(--ink2);max-width:30rem;line-height:1.35}
 .stage{position:relative;margin:3.5rem 0 0}
 .ph{border:1.5px dashed var(--ink2);border-radius:1.4rem;background:repeating-linear-gradient(135deg,rgba(46,32,64,.05) 0 14px,rgba(46,32,64,.09) 14px 28px);display:flex;align-items:flex-end;padding:1.2rem}
@@ -107,3 +108,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.panel{animation:none}.js .story .l{opacity:1;filter:none;transition:none}.js .rv{opacity:1;transform:none;transition:none}.pillar,.built a,.btn,.island,.island .go{transition:none}}
 .skip{position:absolute;left:-999px;top:8px;z-index:30;background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:.6rem;text-decoration:none}
 .skip:focus{left:12px}
+
+.stage .ph{border:0}
+section[id],.lead[id]{scroll-margin-top:96px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:4px}
+.hero h1,.sec h2,.lead h2{text-wrap:balance}
