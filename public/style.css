@@ -103,15 +103,9 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.05;letter-spacing:-.03em;fon
 footer{padding:3rem 0;border-top:1px solid var(--line);color:var(--ink3);font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 :focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:.3rem}
-/* entrance */
-@media(prefers-reduced-motion:no-preference){
-  .hero .wrap>*{animation:rise .8s both}
-  .hero .wrap>*:nth-child(2){animation-delay:.08s}.hero .wrap>*:nth-child(3){animation-delay:.16s}.hero .wrap>*:nth-child(4){animation-delay:.24s}
-  @keyframes rise{from{opacity:0;transform:translateY(18px)}}
-}
 @media(prefers-reduced-motion:reduce){.phone,.pc,.pillar{transition:none}}
 /* platform */
-.flame{width:3.2rem;height:auto;margin-bottom:1.2rem}
+.flame{display:block;width:3.2rem;height:auto;margin-bottom:1.2rem}
 .pillars{margin-top:3.5rem;border-top:1px solid #3B4376}
 .pillar{display:grid;grid-template-columns:4rem 1fr auto;gap:1rem;align-items:baseline;padding:1.5rem 0;border-bottom:1px solid #3B4376;transition:padding .3s,background .3s}
 .pillar:hover{padding-left:1rem;background:rgba(242,176,76,.06)}
@@ -123,3 +117,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 .phones .phone{margin:0}
 .about{max-width:42rem;font-size:1.35rem;line-height:1.5}
 .about p{margin:0 0 1.2rem}
+
+@media(max-width:640px){
+  body{font-size:17px}
+  header .wrap{height:3.6rem}
+  nav a{margin-left:.9rem;font-size:.85rem}
+  nav a:nth-child(2),nav a:nth-child(3){display:none}
+  .brand{white-space:nowrap;font-size:1rem}
+  .hero{padding:3.5rem 0 3rem}
+  section{padding:3rem 0}
+  .center{padding:3rem 0;border-radius:1.4rem;margin:0 .6rem}
+}
