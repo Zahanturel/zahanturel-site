@@ -3,7 +3,7 @@
 @font-face{font-family:"Geist Mono";src:url(fonts/geist-mono.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap}
 :root{
   --bg:#E6DDF2;--bg2:#D9CDEB;--ink:#2E2040;--ink2:#4B3A63;--line:rgba(46,32,64,.22);
-  --coral:#FF6B4A;--glass:rgba(255,255,255,.46);--glass-b:rgba(255,255,255,.7);
+  --coral:#FF6B4A;--coral-deep:#F0512B;--glass:rgba(255,255,255,.46);--glass-b:rgba(255,255,255,.7);
   --sans:"Bricolage Grotesque",system-ui,sans-serif;--serif:"Fraunces",Georgia,serif;--mono:"Geist Mono",ui-monospace,Consolas,monospace;
 }
 *{box-sizing:border-box}
@@ -17,7 +17,7 @@ header{position:relative;z-index:30}
 a{color:inherit}
 .wrap{max-width:74rem;margin:0 auto;padding:0 1.5rem}
 .mono{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
-em.acc{font-family:var(--serif);font-style:italic;font-weight:500;font-variation-settings:"SOFT" 100;color:var(--ink);padding:0 .1em;background:linear-gradient(transparent 46%,var(--coral) 46% 92%,transparent 92%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+em.acc{font-family:var(--serif);font-style:italic;font-weight:500;font-variation-settings:"SOFT" 100;color:#fff;padding:.02em .16em .06em;background:var(--coral-deep);border-radius:.12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 
 /* island nav */
 .island{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:1.6rem;padding:.55rem .6rem .55rem 1.3rem;border-radius:999px;background:rgba(244,238,252,.82);border:1px solid var(--glass-b);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 10px 30px -12px rgba(46,32,64,.35)}
@@ -31,7 +31,7 @@ em.acc{font-family:var(--serif);font-style:italic;font-weight:500;font-variation
 
 /* hero */
 .hero{padding:9rem 0 4rem}
-.hero h1{margin:1.2rem 0 0;font-size:clamp(3.4rem,10.5vw,9.4rem);font-weight:800;letter-spacing:-.04em;line-height:.92;max-width:14ch}
+.hero h1{margin:1.2rem 0 0;font-size:clamp(3.4rem,10.5vw,9.4rem);font-weight:800;letter-spacing:-.04em;line-height:1.14;max-width:14ch}
 .hero .by{margin:2rem 0 0;font-size:clamp(1.2rem,2.2vw,1.7rem);color:var(--ink2);max-width:30rem;line-height:1.35}
 .stage{position:relative;margin:3.5rem 0 0}
 .ph{border:1.5px dashed var(--ink2);border-radius:1.4rem;background:repeating-linear-gradient(135deg,rgba(46,32,64,.05) 0 14px,rgba(46,32,64,.09) 14px 28px);display:flex;align-items:flex-end;padding:1.2rem}
