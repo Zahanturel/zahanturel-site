@@ -27,7 +27,7 @@ em.acc{font-family:var(--serif);font-style:italic;font-weight:500;font-variation
 .island nav a:hover{color:var(--ink)}
 .island .go{white-space:nowrap;background:var(--ink);color:#fff;text-decoration:none;font-size:.88rem;font-weight:600;padding:.55rem 1.1rem;border-radius:999px;transition:background .25s,color .25s}
 .island .go:hover{background:var(--coral);color:var(--ink)}
-@media(max-width:700px){.island nav{display:none}.island{left:12px;right:12px;transform:none;justify-content:space-between;gap:1rem;max-width:calc(100vw - 24px)}}
+@media(max-width:700px){.island>nav{display:none}.island{left:12px;right:12px;transform:none;justify-content:space-between;gap:1rem;max-width:calc(100vw - 24px)}}
 
 /* hero */
 .hero{padding:9rem 0 4rem}
@@ -121,3 +121,20 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline;text-deco
 .built .meta{margin:-.8rem 0 1.4rem;color:var(--ink2);max-width:36rem}
 .built .row .g{display:block}
 @media(max-width:760px){.built .row{grid-template-columns:2.4rem 1fr}.built .row .d{grid-column:2}}
+
+/* phone menu */
+.menu{display:none}
+@media(max-width:700px){
+  .island .nm{margin-right:auto}
+  .menu{display:block}
+  .menu summary{list-style:none;cursor:pointer;width:2.5rem;height:2.5rem;border-radius:999px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1.5px solid var(--ink)}
+  .menu summary::-webkit-details-marker{display:none}
+  .menu summary span{display:block;width:16px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+  .menu[open] summary span:first-child{transform:translateY(3.5px) rotate(45deg)}
+  .menu[open] summary span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+  .sheet{position:absolute;top:calc(100% + 10px);left:0;right:0;display:flex;flex-direction:column;padding:.6rem 1.4rem 1rem;border-radius:1.6rem;background:rgba(244,238,252,.985);border:1px solid var(--glass-b);box-shadow:0 24px 50px -24px rgba(46,32,64,.5);z-index:25}
+  .sheet a{text-decoration:none;font-weight:800;font-size:1.9rem;letter-spacing:-.04em;padding:.8rem 0;border-bottom:1px solid var(--line);color:var(--ink)}
+  .sheet a:last-child{border-bottom:0}
+  .sheet a:hover{color:var(--ink)}
+  .sheet a:active{background:rgba(255,107,74,.18)}
+}

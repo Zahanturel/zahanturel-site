@@ -5,7 +5,13 @@
   root.classList.add("js");
   var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var island = document.querySelector(".island");
-  var items = Array.prototype.slice.call(document.querySelectorAll(".story .l, .pillar, .built a, .shots .ph, .os"));
+  // Phone menu: close after choosing a section, or with Escape.
+  var menu = document.querySelector("details.menu");
+  if (menu) {
+    menu.addEventListener("click", function (e) { if (e.target.closest(".sheet a")) menu.removeAttribute("open"); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") menu.removeAttribute("open"); });
+  }
+  var items = Array.prototype.slice.call(document.querySelectorAll(".story .l, .pillar, .built a, .built .row, .os"));
   items.forEach(function (el) { if (!el.classList.contains("l")) el.classList.add("rv"); });
   if (calm) { items.forEach(function (el) { el.classList.add("in"); }); return; }
   var pending = items.slice();
@@ -25,4 +31,5 @@
   window.addEventListener("scroll", check, { passive: true });
   window.addEventListener("resize", check);
   check();
+
 })();
